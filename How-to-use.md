@@ -10,6 +10,6 @@
 
 ![](https://github.com/SamiEro/Finnkino-Movies-website/blob/master/finnkino_movies_3.png)
 
-4. You can filter for specific movies by typing in the name of the movie in the search bar
+4. You can filter for specific movie by typing in the name of the movie in the search bar
 
 ![](https://github.com/SamiEro/Finnkino-Movies-website/blob/master/finnkino_movies_4.png)
